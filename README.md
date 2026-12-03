@@ -4,6 +4,18 @@
 
 ---
 
+## 0. 实物与演示
+
+<p align="center">
+  <img src="docs/media/weather-clock.jpg" alt="智能天气时钟实物" width="520">
+</p>
+
+**演示视频**：[weather-clock-demo.mp4](docs/media/weather-clock-demo.mp4)（267 KB）
+
+> GitHub 不支持在 README 中内嵌播放本地 mp4，点击上方链接即可下载观看。
+
+---
+
 ## 1. 项目简介
 
 | 项 | 内容 |
