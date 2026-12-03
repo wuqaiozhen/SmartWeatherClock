@@ -7,12 +7,23 @@
 ## 0. 实物与演示
 
 <p align="center">
-  <img src="docs/media/weather-clock.jpg" alt="智能天气时钟实物" width="520">
+  <a href="docs/media/weather-clock-demo.mp4">
+    <img src="docs/media/weather-clock.jpg" alt="智能天气时钟实物" width="520">
+  </a>
 </p>
 
-**演示视频**：[weather-clock-demo.mp4](docs/media/weather-clock-demo.mp4)（267 KB）
+**点击上图**查看演示视频（[weather-clock-demo.mp4](docs/media/weather-clock-demo.mp4)，267 KB）。
 
-> GitHub 不支持在 README 中内嵌播放本地 mp4，点击上方链接即可下载观看。
+<!-- ==================== 视频内嵌播放（可选） ====================
+  GitHub 不支持在 README 里内嵌播放仓库内的 mp4，所以上面用「点击图片 → 下载观看」。
+  想让视频直接在页面上播放，按下面三步做：
+    1. 在 GitHub 网页新建一个 Issue（或任意 PR 评论）
+    2. 把 mp4 拖进输入框，等上传完成
+    3. 复制生成的 https://github.com/user-attachments/assets/xxxxxxxx 链接
+  拿到链接后，把下面 <video> 那一行移到上面图片下方，并替换 src。
+
+  <video src="把这里换成 user-attachments 链接" controls width="520"></video>
+==================================================================== -->
 
 ---
 
